@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download my CV (PDF)"
+  },
+  {
+    "objectID": "SETUP-GUIDE.html",
+    "href": "SETUP-GUIDE.html",
+    "title": "Getting your website online: step-by-step guide",
+    "section": "",
+    "text": "You’ll do Part 1 once (about an hour). After that, updating the site takes about 2 minutes (Part 3).\n\n\n\n1. Make sure you have RStudio 2022.07 or newer. Newer RStudio versions come with Quarto built in, so you don’t need to install anything else. (Check under Help → About RStudio. If yours is older, download the latest RStudio from posit.co.)\n2. Unzip the folder rusinga-website somewhere permanent, e.g. Documents/rusinga-website. Don’t leave it in Downloads.\n3. Open the project. Double-click rusinga-website.Rproj. RStudio opens with the project loaded.\n4. Preview the site. In the top-right pane, click the Build tab, then Render Website. A preview opens in the Viewer or your browser.\nAlternative: click the Terminal tab (next to Console) and type quarto preview, then press Enter.\nWhat’s in the folder:\n\n\n\nFile\nWhat it is\n\n\n\n\n_quarto.yml\nSite settings: title, menu, links\n\n\nindex.qmd\nHome / About page\n\n\nresearch.qmd\nResearch and papers\n\n\nteaching.qmd\nTeaching\n\n\ncv.qmd\nCV page (shows your PDF)\n\n\nstyles.scss\nColours and fonts\n\n\nfiles/\nPut your PDFs here\n\n\nimages/\nPut your photo here\n\n\ndocs/\nThe finished website (created automatically, don’t edit)\n\n\n\n\n\n\n\n1. Create a GitHub account at github.com. Pick your username carefully: your site address will be https://USERNAME.github.io. For example, rekairusinga would give you rekairusinga.github.io.\n2. Install GitHub Desktop from desktop.github.com and sign in. It’s a point-and-click app, so you don’t need any Git commands.\n3. Render the site once (Part 1, step 4) so the docs folder exists.\n4. Add the folder to GitHub Desktop: File → Add local repository → choose your rusinga-website folder. It will say this isn’t a repository yet: click create a repository, then Create repository.\n5. Publish it: click Publish repository. - Name: USERNAME.github.io (with your real username, e.g. rekairusinga.github.io) - Untick “Keep this code private.” Free GitHub Pages needs a public repository.\n6. Turn on GitHub Pages: on github.com, open your repository, then go to Settings → Pages. - Source: Deploy from a branch - Branch: main, folder: /docs → Save\n7. Wait 1–2 minutes, then go to https://USERNAME.github.io. Your site is live.\n8. Finish up: in _quarto.yml, replace YOUR-GITHUB-USERNAME with your username.\n\n\n\n\n\nEdit a .qmd file in RStudio and save.\nBuild → Render Website.\nIn GitHub Desktop, write a short note (e.g. “Added new paper”), click Commit to main, then Push origin.\nThe live site updates within a minute or two.\n\n\n\n\n\n\nDownload your CV from Overleaf, rename it Rusinga_CV.pdf, put it in files/\nAdd your job market paper title, abstract and PDF (research.qmd, files/Rusinga_JMP.pdf)\nAdd a professional headshot (images/profile.jpg), then uncomment the image: line in index.qmd\nAdd your email and Google Scholar link (uncomment lines in index.qmd and _quarto.yml)\nAdd years to each role in the Experience list (index.qmd)\nFill in courses on teaching.qmd\nOptional: buy a custom domain (e.g. rekairusinga.com, about $12–20/year) and connect it under Settings → Pages → Custom domain\n\n\n\n\n\nLines starting with # in _quarto.yml are switched off. Delete the # to switch them on. Indentation (spaces) matters in that file, so keep it lined up.\nText between &lt;!-- and --&gt; in .qmd files is a hidden note to you and won’t show on the site.\n## Heading makes a section heading, **bold** makes bold text, and [text](link) makes a link. It’s the same Markdown you may know from R Markdown.\nTo change the accent colour, edit $accent at the top of styles.scss."
+  },
+  {
+    "objectID": "SETUP-GUIDE.html#part-1-see-the-site-on-your-own-computer",
+    "href": "SETUP-GUIDE.html#part-1-see-the-site-on-your-own-computer",
+    "title": "Getting your website online: step-by-step guide",
+    "section": "",
+    "text": "1. Make sure you have RStudio 2022.07 or newer. Newer RStudio versions come with Quarto built in, so you don’t need to install anything else. (Check under Help → About RStudio. If yours is older, download the latest RStudio from posit.co.)\n2. Unzip the folder rusinga-website somewhere permanent, e.g. Documents/rusinga-website. Don’t leave it in Downloads.\n3. Open the project. Double-click rusinga-website.Rproj. RStudio opens with the project loaded.\n4. Preview the site. In the top-right pane, click the Build tab, then Render Website. A preview opens in the Viewer or your browser.\nAlternative: click the Terminal tab (next to Console) and type quarto preview, then press Enter.\nWhat’s in the folder:\n\n\n\nFile\nWhat it is\n\n\n\n\n_quarto.yml\nSite settings: title, menu, links\n\n\nindex.qmd\nHome / About page\n\n\nresearch.qmd\nResearch and papers\n\n\nteaching.qmd\nTeaching\n\n\ncv.qmd\nCV page (shows your PDF)\n\n\nstyles.scss\nColours and fonts\n\n\nfiles/\nPut your PDFs here\n\n\nimages/\nPut your photo here\n\n\ndocs/\nThe finished website (created automatically, don’t edit)"
+  },
+  {
+    "objectID": "SETUP-GUIDE.html#part-2-put-it-online-with-github-pages-free",
+    "href": "SETUP-GUIDE.html#part-2-put-it-online-with-github-pages-free",
+    "title": "Getting your website online: step-by-step guide",
+    "section": "",
+    "text": "1. Create a GitHub account at github.com. Pick your username carefully: your site address will be https://USERNAME.github.io. For example, rekairusinga would give you rekairusinga.github.io.\n2. Install GitHub Desktop from desktop.github.com and sign in. It’s a point-and-click app, so you don’t need any Git commands.\n3. Render the site once (Part 1, step 4) so the docs folder exists.\n4. Add the folder to GitHub Desktop: File → Add local repository → choose your rusinga-website folder. It will say this isn’t a repository yet: click create a repository, then Create repository.\n5. Publish it: click Publish repository. - Name: USERNAME.github.io (with your real username, e.g. rekairusinga.github.io) - Untick “Keep this code private.” Free GitHub Pages needs a public repository.\n6. Turn on GitHub Pages: on github.com, open your repository, then go to Settings → Pages. - Source: Deploy from a branch - Branch: main, folder: /docs → Save\n7. Wait 1–2 minutes, then go to https://USERNAME.github.io. Your site is live.\n8. Finish up: in _quarto.yml, replace YOUR-GITHUB-USERNAME with your username."
+  },
+  {
+    "objectID": "SETUP-GUIDE.html#part-3-updating-the-site-every-time",
+    "href": "SETUP-GUIDE.html#part-3-updating-the-site-every-time",
+    "title": "Getting your website online: step-by-step guide",
+    "section": "",
+    "text": "Edit a .qmd file in RStudio and save.\nBuild → Render Website.\nIn GitHub Desktop, write a short note (e.g. “Added new paper”), click Commit to main, then Push origin.\nThe live site updates within a minute or two."
+  },
+  {
+    "objectID": "SETUP-GUIDE.html#your-to-do-list-before-the-job-market",
+    "href": "SETUP-GUIDE.html#your-to-do-list-before-the-job-market",
+    "title": "Getting your website online: step-by-step guide",
+    "section": "",
+    "text": "Download your CV from Overleaf, rename it Rusinga_CV.pdf, put it in files/\nAdd your job market paper title, abstract and PDF (research.qmd, files/Rusinga_JMP.pdf)\nAdd a professional headshot (images/profile.jpg), then uncomment the image: line in index.qmd\nAdd your email and Google Scholar link (uncomment lines in index.qmd and _quarto.yml)\nAdd years to each role in the Experience list (index.qmd)\nFill in courses on teaching.qmd\nOptional: buy a custom domain (e.g. rekairusinga.com, about $12–20/year) and connect it under Settings → Pages → Custom domain"
+  },
+  {
+    "objectID": "SETUP-GUIDE.html#editing-tips",
+    "href": "SETUP-GUIDE.html#editing-tips",
+    "title": "Getting your website online: step-by-step guide",
+    "section": "",
+    "text": "Lines starting with # in _quarto.yml are switched off. Delete the # to switch them on. Indentation (spaces) matters in that file, so keep it lined up.\nText between &lt;!-- and --&gt; in .qmd files is a hidden note to you and won’t show on the site.\n## Heading makes a section heading, **bold** makes bold text, and [text](link) makes a link. It’s the same Markdown you may know from R Markdown.\nTo change the accent colour, edit $accent at the top of styles.scss."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Course number: Course title Teaching Assistant · Quarter and year"
+  },
+  {
+    "objectID": "teaching.html#university-of-california-davis",
+    "href": "teaching.html#university-of-california-davis",
+    "title": "Teaching",
+    "section": "",
+    "text": "Course number: Course title Teaching Assistant · Quarter and year"
+  },
+  {
+    "objectID": "teaching.html#university-of-zimbabwe",
+    "href": "teaching.html#university-of-zimbabwe",
+    "title": "Teaching",
+    "section": "University of Zimbabwe",
+    "text": "University of Zimbabwe\n\nCourse title Instructor · Years"
+  },
+  {
+    "objectID": "teaching.html#teaching-materials",
+    "href": "teaching.html#teaching-materials",
+    "title": "Teaching",
+    "section": "Teaching materials",
+    "text": "Teaching materials"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research examines how elections are monitored and how societies address historical injustice. It draws on years of work inside Zimbabwe’s leading citizen observer network and on research into voter registration."
+  },
+  {
+    "objectID": "research.html#election-observation-in-africa",
+    "href": "research.html#election-observation-in-africa",
+    "title": "Research",
+    "section": "Election observation in Africa",
+    "text": "Election observation in Africa\nHow do international and domestic observer groups monitor elections on the African continent, and what does their presence mean for electoral integrity, accountability and public trust?"
+  },
+  {
+    "objectID": "research.html#reparatory-justice",
+    "href": "research.html#reparatory-justice",
+    "title": "Research",
+    "section": "Reparatory justice",
+    "text": "Reparatory justice\nWhat can the United States learn from post-Apartheid South Africa as it debates reparations for Black descendants of enslaved people?"
+  },
+  {
+    "objectID": "research.html#job-market-paper",
+    "href": "research.html#job-market-paper",
+    "title": "Research",
+    "section": "Job market paper",
+    "text": "Job market paper\n\nTitle of your job market paper Add a short abstract here (3–4 sentences). PDF"
+  },
+  {
+    "objectID": "research.html#working-papers",
+    "href": "research.html#working-papers",
+    "title": "Research",
+    "section": "Working papers",
+    "text": "Working papers\n\nTitle of working paper With co-author names · Status, e.g. “Under review” or “Draft available on request”"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Rekai Rusinga",
+    "section": "",
+    "text": "On the academic job market, 2027–28\nRekai Rusinga is a PhD Candidate in the Department of Political Science at the University of California, Davis. His research focuses on international and domestic election observation, primarily on the African continent.\nBefore coming to UC Davis, he studied and taught at the University of Zimbabwe. He worked as a Programs Officer with the Zimbabwe Election Support Network, the country’s leading domestic election observer group, and coordinated research on voter registration with the National Democratic Institute.\nHe is also interested in reparatory justice for Black descendants of enslaved people in the United States, drawing lessons from post-Apartheid South Africa’s experience."
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Rekai Rusinga",
+    "section": "Experience",
+    "text": "Experience\n\nUniversity of California, Davis PhD Candidate, Department of Political Science\n\n\nNational Democratic Institute Research coordinator, voter registration\n\n\nZimbabwe Election Support Network Programs Officer\n\n\nUniversity of Zimbabwe Student and instructor"
+  }
+]

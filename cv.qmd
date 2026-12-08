@@ -1,0 +1,17 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download my CV (PDF)](files/Rusinga_CV.pdf){.btn .btn-dark}
+
+<!--
+How to update your CV:
+1. In Overleaf, click Download PDF.
+2. Rename the file to Rusinga_CV.pdf.
+3. Put it in the "files" folder of this project (replace the old one).
+4. Render the site and push it to GitHub.
+-->
+
+```{=html}
+<iframe src="files/Rusinga_CV.pdf" width="100%" height="900" style="border:1px solid #dcdcd8;"></iframe>
+```

@@ -1,0 +1,25 @@
+---
+title: "Teaching"
+---
+
+<!-- Hiring committees look for this page, especially at teaching-focused schools. -->
+
+## University of California, Davis
+
+::: {.entry}
+[Course number: Course title]{.entry-title}<br>
+[Teaching Assistant · Quarter and year]{.entry-meta}
+:::
+
+## University of Zimbabwe
+
+::: {.entry}
+[Course title]{.entry-title}<br>
+[Instructor · Years]{.entry-meta}
+:::
+
+## Teaching materials
+
+<!-- Optional: link a teaching statement or sample syllabus, e.g.
+[Teaching statement (PDF)](files/Rusinga_Teaching_Statement.pdf)
+-->

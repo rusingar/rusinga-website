@@ -1,0 +1,58 @@
+/*-- scss:defaults --*/
+
+// Fonts from Google Fonts
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
+
+// Colours: ink black, paper white and a "ballot stamp" red accent.
+// Change $accent to any colour you like (e.g. #1f5f8b for blue).
+$accent: #b8122b;
+$ink: #16181d;
+
+$body-color: $ink;
+$body-bg: #ffffff;
+$link-color: $accent;
+$primary: $ink;
+
+$font-family-sans-serif: "Source Serif 4", Georgia, serif;
+$headings-font-family: "Libre Franklin", system-ui, sans-serif;
+$headings-font-weight: 700;
+$font-size-root: 17px;
+
+$navbar-bg: #ffffff;
+$navbar-fg: $ink;
+$navbar-hl: $accent;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+
+.navbar { border-bottom: 1px solid #dcdcd8; }
+.navbar-brand, .navbar-nav { font-family: "Libre Franklin", system-ui, sans-serif; font-weight: 700; }
+
+h2 {
+  border-top: 2px solid $ink;
+  border-bottom: none;
+  padding-top: 0.6rem;
+  margin-top: 2.2rem;
+}
+
+// The red "on the job market" stamp on the home page
+.market-stamp {
+  display: inline-block;
+  border: 2px solid $accent;
+  color: $accent;
+  font-family: "Libre Franklin", sans-serif;
+  font-weight: 700;
+  padding: 0.35rem 0.8rem;
+  border-radius: 4px;
+  transform: rotate(-1.5deg);
+  margin: 0.5rem 0 1rem;
+}
+
+// Paper and experience entries
+.entry { padding: 0.8rem 0; border-bottom: 1px solid #dcdcd8; }
+.entry-title { font-weight: 600; }
+.entry-meta { color: #5b5f69; font-size: 0.9rem; }
+
+// About page buttons
+.about-links .about-link { border-color: $ink !important; color: $ink !important; }
+.about-links .about-link:hover { background: $ink !important; color: #fff !important; }

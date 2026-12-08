@@ -1,0 +1,55 @@
+---
+title: "Rekai Rusinga"
+subtitle: "PhD Candidate, Department of Political Science, University of California, Davis"
+about:
+  template: trestles
+  # To add a photo: put it in the "images" folder, name it profile.jpg,
+  # then remove the # at the start of the next line.
+  # image: images/profile.jpg
+  image-shape: round
+  links:
+    - icon: file-earmark-pdf
+      text: CV
+      href: files/Rusinga_CV.pdf
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/rekairusinga/
+    # - icon: envelope
+    #   text: Email
+    #   href: mailto:YOUR-EMAIL@ucdavis.edu
+    # - icon: mortarboard
+    #   text: Google Scholar
+    #   href: https://scholar.google.com/citations?user=YOUR-ID
+---
+
+[On the academic job market, 2027–28]{.market-stamp}
+
+Rekai Rusinga is a PhD Candidate in the Department of Political Science at the University of California, Davis. His research focuses on international and domestic election observation, primarily on the African continent.
+
+Before coming to UC Davis, he studied and taught at the University of Zimbabwe. He worked as a Programs Officer with the Zimbabwe Election Support Network, the country's leading domestic election observer group, and coordinated research on voter registration with the National Democratic Institute.
+
+He is also interested in reparatory justice for Black descendants of enslaved people in the United States, drawing lessons from post-Apartheid South Africa's experience.
+
+## Experience
+
+::: {.entry}
+[University of California, Davis]{.entry-title}<br>
+PhD Candidate, Department of Political Science
+:::
+
+::: {.entry}
+[National Democratic Institute]{.entry-title}<br>
+Research coordinator, voter registration
+:::
+
+::: {.entry}
+[Zimbabwe Election Support Network]{.entry-title}<br>
+Programs Officer
+:::
+
+::: {.entry}
+[University of Zimbabwe]{.entry-title}<br>
+Student and instructor
+:::
+
+<!-- Tip: add years after each role, e.g. "Programs Officer, 2016–2019" -->

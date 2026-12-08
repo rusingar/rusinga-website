@@ -1,0 +1,3 @@
+Put a professional headshot here named profile.jpg,
+then open index.qmd and remove the # in front of the line:
+  # image: images/profile.jpg

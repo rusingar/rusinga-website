@@ -1,0 +1,37 @@
+---
+title: "Research"
+---
+
+My research examines how elections are monitored and how societies address historical injustice. It draws on years of work inside Zimbabwe's leading citizen observer network and on research into voter registration.
+
+## Election observation in Africa
+
+How do international and domestic observer groups monitor elections on the African continent, and what does their presence mean for electoral integrity, accountability and public trust?
+
+<!-- Add 2–3 sentences about your dissertation: the question, the data, the main argument. -->
+
+## Reparatory justice
+
+What can the United States learn from post-Apartheid South Africa as it debates reparations for Black descendants of enslaved people?
+
+<!-- Add a sentence or two about this project. -->
+
+## Job market paper
+
+::: {.entry}
+[Title of your job market paper]{.entry-title}<br>
+[Add a short abstract here (3–4 sentences).]{.entry-meta}<br>
+[PDF](files/Rusinga_JMP.pdf)
+:::
+
+## Working papers
+
+::: {.entry}
+[Title of working paper]{.entry-title}<br>
+[With co-author names · Status, e.g. "Under review" or "Draft available on request"]{.entry-meta}
+:::
+
+<!--
+To add another paper, copy the four lines starting with ::: {.entry}
+and ending with ::: and paste them below, then change the text.
+-->

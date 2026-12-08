@@ -1,0 +1,45 @@
+# ------------------------------------------------------------
+# Site settings. This file controls the whole website:
+# the title, the menu at the top, the footer and the look.
+# ------------------------------------------------------------
+
+project:
+  type: website
+  output-dir: docs        # the finished website is built into the "docs" folder
+  resources:
+    - files/              # copies your CV and paper PDFs into the website
+
+website:
+  title: "Rekai Rusinga"
+  site-url: "https://YOUR-GITHUB-USERNAME.github.io"   # update once you know it
+  description: "PhD Candidate in Political Science at UC Davis, researching election observation in Africa."
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/rekairusinga/
+        aria-label: LinkedIn
+      # Uncomment (remove the #) and fill in to add more icons:
+      # - icon: envelope
+      #   href: mailto:YOUR-EMAIL@ucdavis.edu
+      #   aria-label: Email
+      # - icon: mortarboard
+      #   href: https://scholar.google.com/citations?user=YOUR-ID
+      #   aria-label: Google Scholar
+  page-footer:
+    left: "© 2026 Rekai Rusinga"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    page-layout: article

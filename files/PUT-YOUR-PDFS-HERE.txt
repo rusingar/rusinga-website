@@ -1,0 +1,6 @@
+Put your PDFs in this folder, using these exact names so the links work:
+
+  Rusinga_CV.pdf     (your CV, downloaded from Overleaf)
+  Rusinga_JMP.pdf    (your job market paper)
+
+You can delete this text file once your PDFs are here.
