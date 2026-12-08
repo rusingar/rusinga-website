@@ -11,7 +11,7 @@ project:
 
 website:
   title: "Rekai Rusinga"
-  site-url: "https://YOUR-GITHUB-USERNAME.github.io"   # update once you know it
+  site-url: "https://rusingar.github.io" # update once you know it
   description: "PhD Candidate in Political Science at UC Davis, researching election observation in Africa."
   navbar:
     left:
