@@ -3,8 +3,6 @@ title: "Rekai Rusinga"
 subtitle: "PhD Candidate, Department of Political Science, University of California, Davis"
 about:
   template: trestles
-  # To add a photo: put it in the "images" folder, name it profile.jpg,
-  # then remove the # at the start of the next line.
   image: images/profile.jpg
   image-shape: round
   links:
@@ -14,9 +12,9 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/rekairusinga/
-    # - icon: envelope
-       text: rrusinga@ucdavis.edu
-       href: mailto:rrusinga@ucdavis.edu
+    - icon: envelope
+      text: Email
+      href: mailto:rrusinga@ucdavis.edu
     # - icon: mortarboard
     #   text: Google Scholar
     #   href: https://scholar.google.com/citations?user=YOUR-ID

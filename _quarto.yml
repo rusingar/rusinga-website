@@ -7,8 +7,8 @@ project:
   type: website
   output-dir: docs        # the finished website is built into the "docs" folder
   resources:
-    - files/              # copies your CV and paper PDFs into the website
-
+    - "files/*"              # copies your CV and paper PDFs into the website
+    - "images*/"
 website:
   title: "Rekai Rusinga"
   site-url: "https://rusingar.github.io" # update once you know it
@@ -27,10 +27,9 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/rekairusinga/
         aria-label: LinkedIn
-      # Uncomment (remove the #) and fill in to add more icons:
-      # - icon: envelope
-      #   href: mailto:YOUR-EMAIL@ucdavis.edu
-      #   aria-label: Email
+      - icon: envelope
+        href: mailto:rrusinga@ucdavis.edu
+        aria-label: Email
       # - icon: mortarboard
       #   href: https://scholar.google.com/citations?user=YOUR-ID
       #   aria-label: Google Scholar

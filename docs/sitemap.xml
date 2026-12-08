@@ -1,27 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR-GITHUB-USERNAME.github.io/cv.html</loc>
+    <loc>https://rusingar.github.io/cv.html</loc>
     <lastmod>2026-12-06T20:53:20.000Z</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-GITHUB-USERNAME.github.io/SETUP-GUIDE.html</loc>
+    <loc>https://rusingar.github.io/SETUP-GUIDE.html</loc>
     <lastmod>2026-12-06T20:53:41.000Z</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-GITHUB-USERNAME.github.io/teaching.html</loc>
+    <loc>https://rusingar.github.io/teaching.html</loc>
     <lastmod>2026-12-06T20:53:18.000Z</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-GITHUB-USERNAME.github.io/research.html</loc>
+    <loc>https://rusingar.github.io/research.html</loc>
     <lastmod>2026-12-06T20:53:15.000Z</lastmod>
   </url>
   <url>
-    <loc>https://YOUR-GITHUB-USERNAME.github.io/index.html</loc>
-    <lastmod>2026-12-06T20:53:11.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://rusingar.github.io/index.html</loc>
-    <lastmod>2026-12-06T20:53:11.000Z</lastmod>
+    <lastmod>2026-12-08T07:34:07.226Z</lastmod>
   </url>
 </urlset>
