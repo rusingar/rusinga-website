@@ -5,7 +5,7 @@ about:
   template: trestles
   # To add a photo: put it in the "images" folder, name it profile.jpg,
   # then remove the # at the start of the next line.
-  # image: images/profile.jpg
+  image: images/profile.jpg
   image-shape: round
   links:
     - icon: file-earmark-pdf
@@ -15,8 +15,8 @@ about:
       text: LinkedIn
       href: https://www.linkedin.com/in/rekairusinga/
     # - icon: envelope
-    #   text: Email
-    #   href: mailto:YOUR-EMAIL@ucdavis.edu
+       text: rrusinga@ucdavis.edu
+       href: mailto:rrusinga@ucdavis.edu
     # - icon: mortarboard
     #   text: Google Scholar
     #   href: https://scholar.google.com/citations?user=YOUR-ID
